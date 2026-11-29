@@ -276,7 +276,7 @@
       : `<div class="plato-card__img plato-card__img--vacio">${window.nanduti({ sw: 0.8 })}<span>${p.nombre}</span><div class="plato-card__tags">${tags}</div></div>`;
     const precio = p.precio == null ? `<span class="precio precio--consultar">Consultar</span>` : `<span class="precio">${euro(p.precio)}</span>`;
     const acc = p.cat === "finde" || p.precio == null
-      ? `<a class="w" href="${wa(`¡Hola Loren! ¿Este finde tenéis ${p.nombre}? Quería reservar.`)}" target="_blank" rel="noopener">${ICO.wa} Reservar</a>`
+      ? `<a class="w" href="${wa(`¡Hola Loren! ¿Este finde tenéis ${p.nombre}? Quería reservar.\n\n🌐 ${T("Reserva hecha desde la web (-20 %)")}`)}" target="_blank" rel="noopener">${ICO.wa} Reservar</a>`
       : `<a class="g" href="${L.links.glovo}" target="_blank" rel="noopener">Glovo</a><a class="u" href="${L.links.uber}" target="_blank" rel="noopener">Uber Eats</a>`;
     return `<article class="plato-card" style="animation-delay:${Math.min(idx, 8) * 0.04}s">${img}
       <div class="plato-card__body">
@@ -374,7 +374,7 @@
     a.target = "_blank"; a.rel = "noopener";
   });
   $$("[data-reserva]").forEach((a) => {
-    a.href = wa(T("¡Hola Loren! Me gustaría reservar una mesa 🙂") + "\n• " + T("Día") + ": \n• " + T("Hora") + ": \n• " + T("Personas") + ": ");
+    a.href = wa(T("¡Hola Loren! Me gustaría reservar una mesa 🙂") + "\n• " + T("Día") + ": \n• " + T("Hora") + ": \n• " + T("Personas") + ": \n\n🌐 " + T("Reserva hecha desde la web (-20 %)"));
     a.target = "_blank"; a.rel = "noopener";
   });
 

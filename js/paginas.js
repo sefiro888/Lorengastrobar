@@ -241,7 +241,7 @@
       if (!fr.reportValidity()) return;
       const f = new FormData(fr);
       const d = f.get("fecha") ? new Date(f.get("fecha") + "T12:00").toLocaleDateString(LOCALE, { weekday: "long", day: "numeric", month: "long" }) : "";
-      const msg = T("¡Hola Loren! Me gustaría reservar mesa 🙂") + `\n• ${T("Nombre")}: ${f.get("nombre")}\n• ${T("Día")}: ${d}\n• ${T("Hora")}: ${f.get("hora")}\n• ${T("Personas")}: ${f.get("personas")}\n• ${T("Zona")}: ${f.get("zona")}\n${f.get("nota") ? "• " + T("Nota") + ": " + f.get("nota") : ""}`;
+      const msg = T("¡Hola Loren! Me gustaría reservar mesa 🙂") + `\n• ${T("Nombre")}: ${f.get("nombre")}\n• ${T("Día")}: ${d}\n• ${T("Hora")}: ${f.get("hora")}\n• ${T("Personas")}: ${f.get("personas")}\n• ${T("Zona")}: ${f.get("zona")}\n${f.get("nota") ? "• " + T("Nota") + ": " + f.get("nota") + "\n" : ""}\n🌐 ${T("Reserva hecha desde la web (-20 %)")}`;
       window.open(wa(msg), "_blank", "noopener");
     });
   }

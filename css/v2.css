@@ -456,3 +456,23 @@ h3, h4 { font-family: var(--f-display); font-weight: 700; }
 .bandeja-card:hover .bandeja-card__img .nav-sinfoto { transform: rotate(20deg); }
 .nav-pasos { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 760px) { .nav-pasos { grid-template-columns: 1fr; } }
+
+/* ---------- Oferta: -20 % reservando por la web ---------- */
+.promo-web { position: relative; overflow: hidden; background: radial-gradient(120% 160% at 15% 50%, #ffe9a6 0%, var(--maiz) 45%, #c48a1a 100%); color: var(--vino-900); padding: clamp(26px, 4vw, 40px) 0; border-block: 3px solid #59011d; }
+.promo-web::after { content: ""; position: absolute; top: -50%; bottom: -50%; width: 120px; left: -200px; background: linear-gradient(90deg, transparent, rgba(255,253,240,.55), transparent); transform: skewX(-18deg); animation: promo-brillo 5s ease-in-out 1s infinite; pointer-events: none; }
+@keyframes promo-brillo { 0% { left: -200px; } 35%, 100% { left: 110%; } }
+.promo-web__in { display: flex; align-items: center; gap: clamp(18px, 3vw, 40px); position: relative; z-index: 1; }
+.promo-web__sello { flex: none; width: clamp(118px, 13vw, 160px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #7d0b2e, #59011d 55%, #2a000e); color: var(--crema); display: grid; place-content: center; text-align: center; transform: rotate(-10deg); box-shadow: 0 0 0 5px var(--crema), 0 0 0 8px #59011d, 0 18px 34px -10px rgba(42,0,14,.6); animation: promo-latido 2.4s ease-in-out infinite; }
+.promo-web__sello b { font-family: var(--f-titular); font-weight: 400; font-size: clamp(2.4rem, 4.4vw, 3.4rem); line-height: .95; color: var(--maiz-2, #f4d27a); }
+.promo-web__sello span { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+@keyframes promo-latido { 0%, 100% { transform: rotate(-10deg) scale(1); } 50% { transform: rotate(-7deg) scale(1.05); } }
+.promo-web__txt { flex: 1; }
+.promo-web__txt .eyebrow { color: #59011d; }
+.promo-web h2 { font-family: var(--f-titular); font-weight: 400; text-transform: uppercase; font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.05; margin: 6px 0 6px; color: #2a000e; }
+.promo-web h2 em { font-family: var(--f-script); text-transform: none; font-style: normal; color: #59011d; display: inline-block; transform: rotate(-2deg); }
+.promo-web p { margin: 0; color: rgba(42,0,14,.85); font-size: .95rem; font-weight: 500; }
+.promo-web .btn { flex: none; }
+@media (max-width: 760px) { .promo-web__in { flex-direction: column; text-align: center; } }
+.promo-web__mini { display: flex; align-items: center; gap: 14px; margin: 14px 0 6px; padding: 12px 18px 12px 14px; border-radius: 18px; background: linear-gradient(110deg, #ffe9a6, var(--maiz)); color: #2a000e; box-shadow: 0 12px 26px -14px rgba(42,0,14,.55); border: 2px solid #59011d; }
+.promo-web__mini b { flex: none; font-family: var(--f-titular); font-weight: 400; font-size: 2.3rem; line-height: 1; color: #59011d; }
+.promo-web__mini span { font-size: .95rem; line-height: 1.35; }

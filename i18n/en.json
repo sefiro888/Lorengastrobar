@@ -1690,5 +1690,12 @@
  "Nochebuena 24 · Fin de Año 31": "Christmas Eve 24 · New Year's Eve 31",
  "Bocaditos de Navidad <em>a la paraguaya</em>": "Christmas bites <em>Paraguayan style</em>",
  "Combos caseros de 50 bocaditos y tablas de embutidos y quesos. Encarga con antelación.": "Homemade combos of 50 bites, plus cured meat and cheese boards. Order in advance.",
- "Ver los combos": "See the combos"
+ "Ver los combos": "See the combos",
+ "<b>-20%</b><span><strong>Reservando por la web</strong> te descontamos un 20 % de tu ticket.</span>": "<b>-20%</b><span><strong>Book through the website</strong> and get 20% off your bill.</span>",
+ "<b>-20%</b><span>en tu ticket</span>": "<b>-20%</b><span>off your bill</span>",
+ "Haz tu reserva desde esta web (formulario o WhatsApp) y te descontamos el 20 % de tu ticket.": "Book from this website (form or WhatsApp) and we'll take 20% off your bill.",
+ "Reservar con descuento": "Book with discount",
+ "Sólo reservando por la web": "Only when you book online",
+ "Reserva hecha desde la web (-20 %)": "Booking made on the website (-20%)",
+ "Reserva aquí y ahorra un 20 % <em>en tu ticket</em>": "Book here and save 20% <em>on your bill</em>"
 }

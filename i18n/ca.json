@@ -1690,5 +1690,12 @@
  "Nochebuena 24 · Fin de Año 31": "Nit de Nadal 24 · Cap d'Any 31",
  "Bocaditos de Navidad <em>a la paraguaya</em>": "Bocadets de Nadal <em>a la paraguaiana</em>",
  "Combos caseros de 50 bocaditos y tablas de embutidos y quesos. Encarga con antelación.": "Combos casolans de 50 bocadets i taules d'embotits i formatges. Encarrega'ls amb antelació.",
- "Ver los combos": "Veure els combos"
+ "Ver los combos": "Veure els combos",
+ "<b>-20%</b><span><strong>Reservando por la web</strong> te descontamos un 20 % de tu ticket.</span>": "<b>-20%</b><span><strong>Reservant per la web</strong> et descomptem un 20 % del tiquet.</span>",
+ "<b>-20%</b><span>en tu ticket</span>": "<b>-20%</b><span>al teu tiquet</span>",
+ "Haz tu reserva desde esta web (formulario o WhatsApp) y te descontamos el 20 % de tu ticket.": "Fes la reserva des d'aquesta web (formulari o WhatsApp) i et descomptem el 20 % del tiquet.",
+ "Reservar con descuento": "Reservar amb descompte",
+ "Sólo reservando por la web": "Només reservant per la web",
+ "Reserva hecha desde la web (-20 %)": "Reserva feta des de la web (-20 %)",
+ "Reserva aquí y ahorra un 20 % <em>en tu ticket</em>": "Reserva aquí i estalvia un 20 % <em>al teu tiquet</em>"
 }
