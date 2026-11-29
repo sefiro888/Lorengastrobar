@@ -476,3 +476,26 @@ h3, h4 { font-family: var(--f-display); font-weight: 700; }
 .promo-web__mini { display: flex; align-items: center; gap: 14px; margin: 14px 0 6px; padding: 12px 18px 12px 14px; border-radius: 18px; background: linear-gradient(110deg, #ffe9a6, var(--maiz)); color: #2a000e; box-shadow: 0 12px 26px -14px rgba(42,0,14,.55); border: 2px solid #59011d; }
 .promo-web__mini b { flex: none; font-family: var(--f-titular); font-weight: 400; font-size: 2.3rem; line-height: 1; color: #59011d; }
 .promo-web__mini span { font-size: .95rem; line-height: 1.35; }
+
+/* ---------- Barra de oferta fija arriba (-20 % reservando por la web) ---------- */
+:root { --oferta-h: 0px; }
+body:has(.oferta-bar) { --oferta-h: 40px; padding-top: var(--oferta-h); }
+html:has(.oferta-bar) { scroll-padding-top: calc(var(--nav-h) + 40px); }
+.oferta-bar { position: fixed; inset: 0 0 auto; z-index: 101; height: var(--oferta-h); display: flex; align-items: stretch; overflow: hidden; background: linear-gradient(90deg, #c48a1a, #f4d27a 25%, #ffe9a6 50%, #f4d27a 75%, #c48a1a); border-bottom: 2px solid #59011d; color: var(--vino-900); font-size: .86rem; font-weight: 800; letter-spacing: .02em; box-shadow: 0 6px 18px -8px rgba(0,0,0,.6); }
+.oferta-bar::after { content: ""; position: absolute; top: 0; bottom: 0; width: 140px; left: -200px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); transform: skewX(-20deg); animation: oferta-brillo 4.5s ease-in-out infinite; pointer-events: none; }
+@keyframes oferta-brillo { 0% { left: -200px; } 45%, 100% { left: 110%; } }
+.oferta-bar__cinta { flex: 1; overflow: hidden; display: flex; align-items: center; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+.oferta-bar__pista { display: flex; align-items: center; width: max-content; animation: oferta-cinta 45s linear infinite; }
+.oferta-bar__pista span { white-space: nowrap; padding: 0 20px; display: inline-block; text-transform: uppercase; }
+.oferta-bar__pista span::after { content: "★"; color: #59011d; font-size: .8rem; margin-left: 20px; }
+.oferta-bar__pista b { display: inline-block; background: #59011d; color: var(--maiz-2); font-family: var(--f-titular); font-weight: 400; font-size: 1.05rem; letter-spacing: .02em; padding: 1px 9px; border-radius: 6px; transform: rotate(-3deg); margin-right: 4px; }
+.oferta-bar:hover .oferta-bar__pista { animation-play-state: paused; }
+@keyframes oferta-cinta { to { transform: translateX(-50%); } }
+.oferta-bar__btn { position: relative; z-index: 1; flex: none; display: inline-flex; align-items: center; gap: 6px; margin: 5px 10px 5px 4px; padding: 0 16px; border-radius: 999px; background: #59011d; color: var(--crema); font-weight: 800; font-size: .82rem; text-transform: uppercase; letter-spacing: .04em; text-decoration: none; animation: oferta-pulso 2s ease-in-out infinite; transition: background .2s; }
+.oferta-bar__btn svg { width: 15px; height: 15px; transition: transform .2s; }
+.oferta-bar__btn:hover { background: #7d0b2e; }
+.oferta-bar__btn:hover svg { transform: translateX(3px); }
+@keyframes oferta-pulso { 0%, 100% { box-shadow: 0 0 0 0 rgba(89,1,29,.55); } 50% { box-shadow: 0 0 0 6px rgba(89,1,29,0); } }
+.nav { top: var(--oferta-h); }
+.drawer { padding-top: calc(90px + var(--oferta-h)); }
+@media (max-width: 600px) { .oferta-bar { font-size: .76rem; } .oferta-bar__pista span { padding: 0 14px; } .oferta-bar__pista span::after { margin-left: 14px; } .oferta-bar__btn { padding: 0 12px; margin-right: 6px; font-size: .74rem; } }

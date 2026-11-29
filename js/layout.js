@@ -24,7 +24,14 @@
   const TT = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg>';
   const FB = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.7-.6z"/></svg>';
 
+  // Barra de oferta (arriba del todo): texto que se desliza despacio + botón fijo a la reserva
+  const OFERTA = [T("<b>-20 %</b> en tu ticket reservando por la web"), T("Reserva en un minuto desde el móvil"), T("<b>-20 %</b> reservando con el formulario o por WhatsApp")];
+  const ofertaTira = Array(4).fill(OFERTA).flat().map((t) => `<span>${t}</span>`).join("");
   const top = `
+<div class="oferta-bar" role="region" aria-label="${T("Oferta: 20 % de descuento reservando por la web")}">
+  <div class="oferta-bar__cinta" aria-hidden="true"><div class="oferta-bar__pista">${ofertaTira}${ofertaTira}</div></div>
+  <a class="oferta-bar__btn" href="${P}visitanos.html#reservar">${T("Reservar")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
 <header class="nav">
   <div class="wrap">
     <a href="${P}index.html" class="nav__logo" aria-label="${T("Loren Restobar, inicio")}"><img src="img/marca/logo-loren.webp" alt="Loren Restobar"></a>
