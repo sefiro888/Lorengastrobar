@@ -33,7 +33,6 @@ window.LOREN = {
   links: {
     glovo: "https://glovoapp.com/es/es/barcelona/stores/gastrobar-loren-barcelona",
     uber: "https://www.ubereats.com/es/store/loren-gastrobar/y6M32ynvUwe-7RRwnYxhhw",
-    opentable: "https://www.opentable.es/r/loren-restobar-barcelona",
     maps: "https://maps.app.goo.gl/TBXBmcyFdx3NDJSJ7",
     instagram: "https://www.instagram.com/lorenrestobar_/",
     tiktok: "https://www.tiktok.com/@lorenrestobar",
