@@ -25,7 +25,7 @@
   const FB = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.7-.6z"/></svg>';
 
   // Barra de oferta (arriba del todo): texto que se desliza despacio + botón fijo a la reserva
-  const OFERTA = [T("<b>-20 %</b> en tu ticket reservando por la web"), T("Reserva en un minuto desde el móvil"), T("<b>-20 %</b> reservando con el formulario o por WhatsApp")];
+  const OFERTA = [T("<b>-20 %</b> en tu ticket reservando por la web"), T("Reserva en un minuto desde el móvil"), T("<b>-20 %</b> reservando con el formulario o por WhatsApp"), T("Platos de la carta · No incluye bebidas ni menús · No acumulable")];
   const ofertaTira = Array(4).fill(OFERTA).flat().map((t) => `<span>${t}</span>`).join("");
   const top = `
 <div class="oferta-bar" role="region" aria-label="${T("Oferta: 20 % de descuento reservando por la web")}">

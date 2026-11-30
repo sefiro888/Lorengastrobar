@@ -499,3 +499,7 @@ html:has(.oferta-bar) { scroll-padding-top: calc(var(--nav-h) + 40px); }
 .nav { top: var(--oferta-h); }
 .drawer { padding-top: calc(90px + var(--oferta-h)); }
 @media (max-width: 600px) { .oferta-bar { font-size: .76rem; } .oferta-bar__pista span { padding: 0 14px; } .oferta-bar__pista span::after { margin-left: 14px; } .oferta-bar__btn { padding: 0 12px; margin-right: 6px; font-size: .74rem; } }
+.promo-web p.promo-web__cond { margin-top: 8px; font-size: .78rem; font-weight: 600; color: rgba(42,0,14,.72); }
+.promo-web p.promo-web__cond::before { content: "* "; }
+p.promo-web__cond--mini { margin: 0 0 10px; font-size: .78rem; color: var(--tinta-2, #6b5458); }
+p.promo-web__cond--mini::before { content: "* "; }
