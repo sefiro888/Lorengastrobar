@@ -11,9 +11,9 @@
 
   var L = (document.documentElement.lang || "es").slice(0, 2);
   var TX = {
-    es: { dia: "8 de diciembre", sub: "Virgen de Caacupé", p1: "Hoy Paraguay celebra a su Virgen patrona.", p2: "¡Feliz día a toda nuestra comunidad paraguaya! Abrimos con nuestro horario de siempre.", carta: "Ver la carta", cerrar: "Cerrar" },
-    ca: { dia: "8 de desembre", sub: "Verge de Caacupé", p1: "Avui el Paraguai celebra la seva Verge patrona.", p2: "Bon dia a tota la nostra comunitat paraguaiana! Obrim amb el nostre horari de sempre.", carta: "Veure la carta", cerrar: "Tancar" },
-    en: { dia: "8 December", sub: "Virgin of Caacupé", p1: "Today Paraguay celebrates its patron Virgin.", p2: "Happy feast day to our whole Paraguayan community! We are open at our usual hours.", carta: "See the menu", cerrar: "Close" }
+    es: { dia: "8 de diciembre", sub: "Virgen de Caacupé", p1: "Hoy Paraguay celebra a su Virgen patrona.", p2: "¡Feliz día a toda nuestra comunidad paraguaya!", carta: "Ver la carta", cerrar: "Cerrar" },
+    ca: { dia: "8 de desembre", sub: "Verge de Caacupé", p1: "Avui el Paraguai celebra la seva Verge patrona.", p2: "Bon dia a tota la nostra comunitat paraguaiana!", carta: "Veure la carta", cerrar: "Tancar" },
+    en: { dia: "8 December", sub: "Virgin of Caacupé", p1: "Today Paraguay celebrates its patron Virgin.", p2: "Happy feast day to our whole Paraguayan community!", carta: "See the menu", cerrar: "Close" }
   };
   var t = TX[L] || TX.es;
   var pref = typeof PREF !== "undefined" ? PREF : "";
