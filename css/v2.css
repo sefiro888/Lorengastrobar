@@ -503,3 +503,30 @@ html:has(.oferta-bar) { scroll-padding-top: calc(var(--nav-h) + 40px); }
 .promo-web p.promo-web__cond::before { content: "* "; }
 p.promo-web__cond--mini { margin: 0 0 10px; font-size: .78rem; color: var(--tinta-2, #6b5458); }
 p.promo-web__cond--mini::before { content: "* "; }
+
+/* ---------- Caacupé 8-dic: franja fija con velas y ñandutí (temporal; se borra con data-hasta) ---------- */
+.caacupe-fija { position: relative; overflow: hidden; padding: clamp(34px, 5vw, 66px) 0; background: linear-gradient(180deg, #050a16, #0b1630 55%, #1a1a30); border-block: 1px solid rgba(232,180,58,.4); }
+.cf__velas { position: absolute; inset: 0; pointer-events: none; }
+.cf__velas i { position: absolute; bottom: -40px; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle, #fff1c4, rgba(244,190,80,.55) 45%, transparent 70%); animation: cf-sube 9s linear infinite; opacity: 0; }
+.cf__velas i:nth-child(1) { left: 6%; animation-delay: 0s; transform: scale(2.2); }
+.cf__velas i:nth-child(2) { left: 16%; animation-delay: 3s; animation-duration: 11s; }
+.cf__velas i:nth-child(3) { left: 27%; animation-delay: 6s; transform: scale(3); }
+.cf__velas i:nth-child(4) { left: 38%; animation-delay: 1.5s; animation-duration: 10s; }
+.cf__velas i:nth-child(5) { left: 49%; animation-delay: 4.5s; transform: scale(1.8); }
+.cf__velas i:nth-child(6) { left: 60%; animation-delay: 2s; animation-duration: 12s; transform: scale(2.6); }
+.cf__velas i:nth-child(7) { left: 71%; animation-delay: 7s; }
+.cf__velas i:nth-child(8) { left: 82%; animation-delay: 0.8s; animation-duration: 10s; transform: scale(2.4); }
+.cf__velas i:nth-child(9) { left: 91%; animation-delay: 5s; transform: scale(1.6); }
+.cf__velas i:nth-child(10) { left: 33%; animation-delay: 8s; animation-duration: 13s; transform: scale(3.4); }
+@keyframes cf-sube { 0% { opacity: 0; translate: 0 0; } 12% { opacity: .95; } 85% { opacity: .8; } 100% { opacity: 0; translate: 30px -360px; } }
+.cf__in { display: flex; align-items: center; gap: clamp(18px, 3vw, 44px); position: relative; }
+.cf__flor { width: clamp(90px, 12vw, 160px); flex: none; animation: girar 36s linear infinite; filter: sepia(1) saturate(2.4) hue-rotate(-12deg) brightness(1.15) drop-shadow(0 0 22px rgba(244,210,122,.55)); }
+.cf__txt { flex: 1; }
+.cf__txt .eyebrow { color: var(--maiz-2); }
+.caacupe-fija h2 { font-family: var(--f-titular); font-weight: 400; text-transform: uppercase; font-size: clamp(1.9rem, 4vw, 3.1rem); line-height: 1.05; margin: 6px 0 8px; color: var(--crema); }
+.caacupe-fija h2 em { font-family: var(--f-script); text-transform: none; font-style: normal; display: inline-block; transform: rotate(-2deg); padding: .22em .3em .1em .05em; margin: -.22em -.3em -.1em -.05em; background: linear-gradient(100deg, #c9902a 0%, #fff4cf 40%, #f4d27a 55%, #c9902a 100%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: cf-brillo 4.5s ease-in-out infinite; }
+@keyframes cf-brillo { 0% { background-position: 120% 0; } 100% { background-position: -60% 0; } }
+.caacupe-fija p { margin: 0; color: rgba(243,238,220,.86); font-size: 1rem; max-width: 60ch; }
+.caacupe-fija .btn { flex: none; }
+@media (max-width: 760px) { .cf__in { flex-direction: column; text-align: center; } .caacupe-fija p { margin-inline: auto; } }
+@media (prefers-reduced-motion: reduce) { .cf__velas i, .cf__flor, .caacupe-fija h2 em { animation: none; } .cf__velas i { opacity: .6; } }
