@@ -1,5 +1,5 @@
 /* Aviso animado del 8 de diciembre · Fiesta de la Virgen de Caacupé (patrona de Paraguay).
-   Sólo aparece ese día (hora de Madrid), una vez por visita. Pasado el día no hace nada.
+   Sólo aparece ese día (hora de Madrid), cada vez que se abre la portada. Pasado el día no hace nada.
    Para verlo antes: añade ?caacupe=1 a la dirección de la portada. */
 (function () {
   "use strict";
@@ -7,7 +7,6 @@
   var hoy = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date());
   var prueba = /[?&]caacupe=1\b/.test(location.search);
   if (hoy !== FECHA && !prueba) return;
-  try { if (!prueba && sessionStorage.getItem("caacupe-visto")) return; } catch (e) {}
 
   var L = (document.documentElement.lang || "es").slice(0, 2);
   var TX = {
@@ -123,7 +122,6 @@
     if (!quieto) { raf = requestAnimationFrame(pinta); setTimeout(function () { if (vivo) rafaga(); }, 350); setTimeout(function () { if (vivo) rafaga(); }, 1500); }
 
     function cerrar() {
-      try { sessionStorage.setItem("caacupe-visto", "1"); } catch (e) {}
       vivo = false; cancelAnimationFrame(raf); window.removeEventListener("resize", medir);
       document.body.style.overflow = prev;
       m.classList.remove("on");
